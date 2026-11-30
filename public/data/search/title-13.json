@@ -326,7 +326,11 @@
         "number": "231",
         "name": "Chapters 231–235 Highways and Bridges"
       },
-      "status": "obsolete",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "obsolete"
+      ],
       "text": "Sections 13-193 to 13-249 , inclusive, are obsolete or repealed.\n\nNote: These sections were formerly published as chapter 235.",
       "href": "?chapter=231&section=group-13-193-to-13-194-to-13-195-to-13-196-to-13-197-to-13-198-to-13-199-to-13-200-to-13-201-to-13-202-to-13-203-to-13-204-to-13-205-to-13-206-to-13-207-to-13-208-to-13-209-to-13-210-to-13-211-to-13-212-to-13-213-to-13-214-to-13-215-to-13-216-to-13-217-to-13-218-to-13-219-to-13-220-to-13-221-to-13-222-to-13-223-to-13-224-to-13-225-to-13-226-to-13-227-to-13-228-to-13-229-to-13-230-to-13-231-to-13-232-to-13-233-to-13-234-to-13-235-to-13-236-to-13-237-to-13-238-to-13-239-to-13-240-to-13-241-to-13-242-to-13-243-to-13-244-to-13-245-to-13-246-to-13-247-to-13-248-to-13-249"
     }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-12T22:44:45.288057Z",
+  "generatedAt": "2026-11-30T23:35:43.782244Z",
   "base": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-11-12T22:30:49Z",
-    "manifestSha256": "cdb2c088749fda20f00424acde06beb61caf55ea0167d8d6b8539765a04d3898"
+    "generatedAt": "2026-11-30T23:22:42Z",
+    "manifestSha256": "6873453ddaccd09138b251be8a8424a3fb0099580ec8a6ab43ebedb5cda2c92b"
   },
   "counts": {
     "infractions": 1793,
@@ -21,7 +21,7 @@
     {
       "path": "infractions/manifest.json",
       "bytes": 5462,
-      "sha256": "bc01a21d4e1277a6f47a2495de621e211eaa3da50d6e3f7fb93f8204f22e3ba8"
+      "sha256": "2db64b49e5fc27d4c892af6ff64b9d83d12002d7a55cdd52042c3068ed806323"
     },
     {
       "path": "infractions/title-01.json",
@@ -276,7 +276,7 @@
     {
       "path": "links/manifest.json",
       "bytes": 7249,
-      "sha256": "9805e47d0fb74a880b5d55840fe1e447ed5e452b29b317ea8f7b5c967dfe114e"
+      "sha256": "452ac3bf363783c6d8b9bd4054cbcb63eb98d14f3e4d644cb94b3c4e81844304"
     },
     {
       "path": "links/title-01.json",
@@ -751,7 +751,7 @@
     {
       "path": "statutes-index/manifest.json",
       "bytes": 5444,
-      "sha256": "1d73c65245f6a4a63b230dd186c71c5b679c10ff71566fa350ad3bfa3b1c76f4"
+      "sha256": "a158e090ab29c544a86b7c3ecab641d222cd8c4baa913bf22ffdc43c13c75c76"
     },
     {
       "path": "statutes-index/n.json",

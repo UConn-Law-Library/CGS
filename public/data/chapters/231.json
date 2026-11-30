@@ -347,7 +347,11 @@
       ],
       "heading": "Secs. 13-193 to 13-249. Toll bridges.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_231-235.htm#secs_13-193_to_13-249",
-      "status": "obsolete",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "obsolete"
+      ],
       "content": {
         "body": [
           "Sections 13-193 to 13-249 , inclusive, are obsolete or repealed.",

@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0.0",
   "editionYear": 2026,
-  "generatedAt": "2026-11-12T22:44:55Z",
+  "generatedAt": "2026-11-30T23:35:50Z",
   "strategy": "replace-by-citation",
   "base": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-11-12T22:30:49Z",
-    "manifestSha256": "cdb2c088749fda20f00424acde06beb61caf55ea0167d8d6b8539765a04d3898"
+    "generatedAt": "2026-11-30T23:22:42Z",
+    "manifestSha256": "6873453ddaccd09138b251be8a8424a3fb0099580ec8a6ab43ebedb5cda2c92b"
   },
   "source": {
     "name": "Connecticut General Statutes 2026 supplement",
     "url": "https://www.cga.ct.gov/2026/sup/titles.htm",
-    "retrievedAt": "2026-11-12T22:44:55Z"
+    "retrievedAt": "2026-11-30T23:35:50Z"
   },
   "titles": [
     {
@@ -6207,12 +6207,12 @@
     {
       "path": "search/title-03.json",
       "bytes": 136287,
-      "sha256": "e7dbc4c4fd0d824762635184c337122743a8dc05e58e0e80726a6a46b897f4f7"
+      "sha256": "083ee389511ac856a840770f227f9b60d7d6a66454995400a145397f9a05cc57"
     },
     {
       "path": "search/title-04.json",
       "bytes": 211489,
-      "sha256": "128a788128875314876d72ec7f410a611a302d36a9f56e09b13c6af5df1a1bf5"
+      "sha256": "6f5b5cef1d205e689956a1d995267954fca16b16de3b2580c086d2fbf616c970"
     },
     {
       "path": "search/title-04a.json",
@@ -6247,12 +6247,12 @@
     {
       "path": "search/title-07.json",
       "bytes": 243199,
-      "sha256": "3697d265eac92d3e02aab2a11b0b4198f4a33fe91168cebc254cd529ad95d6fd"
+      "sha256": "b9ed6b4448ab8ff728e66249c3284663e7e5e109ee7c2a7b47d313618bf830c5"
     },
     {
       "path": "search/title-08.json",
       "bytes": 383591,
-      "sha256": "28d5fa77afd885b3162c4e76bd13bdd01e4f24d9b5819b3319ec7dc88b27cd4b"
+      "sha256": "1465d45f4fb0cc6f49546068fa6c503ac9527779e2c9b079fb75f258e7167895"
     },
     {
       "path": "search/title-09.json",
@@ -6262,12 +6262,12 @@
     {
       "path": "search/title-10.json",
       "bytes": 817217,
-      "sha256": "99b7190c09d346eb001f0782585fe6bc862e1df1f30d6b2d1e13c14c6e883d24"
+      "sha256": "52da42b2bd1ceb2a2b1327bdec0117bea98735fe909bb452870c47f69abc0c99"
     },
     {
       "path": "search/title-10a.json",
       "bytes": 550311,
-      "sha256": "874fd173f6ed95be87cb717109d1e8a77bfeda6b272799adfbb2fd2dd104f517"
+      "sha256": "da12c0d23ff317a8dc6be7920d15d062ab4cd91649d3e0e4c12db5621a50549a"
     },
     {
       "path": "search/title-11.json",
@@ -6277,7 +6277,7 @@
     {
       "path": "search/title-12.json",
       "bytes": 931653,
-      "sha256": "eba7bd79a0c3d456444c9d20e29fda5c04413fc712ba3b4a1270e4d633c10975"
+      "sha256": "67c3aff2990f7bafc2662b7926d4d8565e8670ea83776d07586ef96b7eb7133f"
     },
     {
       "path": "search/title-13a.json",
@@ -6292,7 +6292,7 @@
     {
       "path": "search/title-14.json",
       "bytes": 622965,
-      "sha256": "0402897153581ada0b406931595b23cfb276e858f3306cfb4875200d41686307"
+      "sha256": "749980282c27767056420fd27cf315406da5fcf61d2b7e1b437255c6837168a7"
     },
     {
       "path": "search/title-15.json",
@@ -6302,7 +6302,7 @@
     {
       "path": "search/title-16.json",
       "bytes": 366477,
-      "sha256": "c36bdee9f3fb09cc77daea02b7ac9bd8becd55597cfc10038e9c045d09a6faa9"
+      "sha256": "382f06a4791f49840067f63c0a8262bfd2cff9d18d0e1478d6ad1a040f1a34c4"
     },
     {
       "path": "search/title-16a.json",
@@ -6312,7 +6312,7 @@
     {
       "path": "search/title-17a.json",
       "bytes": 274859,
-      "sha256": "58555f0ec1a84862e1e45a22082f119d7aabab876e8180d9ea2db54379817a25"
+      "sha256": "57b07127caa3574f6c003a126508a80ef4675ed77f92922c2b23d4d9b895f4ad"
     },
     {
       "path": "search/title-17b.json",
@@ -6327,7 +6327,7 @@
     {
       "path": "search/title-19a.json",
       "bytes": 462666,
-      "sha256": "2d2c68d73f12e662b0ccea204c20bd6f0b576b696277da2cbb59d7656e291ca1"
+      "sha256": "3d60b779193206ed55ce6965dc9c4d16a50ce2d66b6bcd124bea79e48f5af5b7"
     },
     {
       "path": "search/title-20.json",
@@ -6342,7 +6342,7 @@
     {
       "path": "search/title-21a.json",
       "bytes": 450340,
-      "sha256": "0b6f4188568d5bb518785a610300645947c6b44c2ce76ed7573286f56c289c09"
+      "sha256": "eaaf4f515490688ff467b5a513d63afcc9b2ac29088300f95d3bc7549be280c3"
     },
     {
       "path": "search/title-22.json",
@@ -6352,7 +6352,7 @@
     {
       "path": "search/title-22a.json",
       "bytes": 495129,
-      "sha256": "4cfe826e018125ddb8883d27aa6f27d48ded8105c7ed4d5a921836e8f7f23453"
+      "sha256": "f56b7ccf33643f862bddb94301d932a58cbe1b25923e1f4cf242b773e39d7761"
     },
     {
       "path": "search/title-23.json",
@@ -6392,12 +6392,12 @@
     {
       "path": "search/title-31.json",
       "bytes": 236899,
-      "sha256": "7fe1f012368f109d2502912af0057e58ae75423bae87a2ca11b1b261b37c9269"
+      "sha256": "b7615fae276ba1b69d52d26ec7095bda974fe984ee09db1eca7d024aa25f4ed6"
     },
     {
       "path": "search/title-32.json",
       "bytes": 240510,
-      "sha256": "2b9ba2e43ad3955d1fd1de8d609e251a8add76a313a251d389170f63f67092d2"
+      "sha256": "3487c481fd10f747b7b2479877c72d5106fb8e635f4cf18963f8990bc590da2d"
     },
     {
       "path": "search/title-34.json",
@@ -6417,7 +6417,7 @@
     {
       "path": "search/title-38a.json",
       "bytes": 268458,
-      "sha256": "3ca6f1aa3db31dea1776b945a614b1aa2297ab4ab663c11c642627668c3ebfe3"
+      "sha256": "f314c59bedda62d5f0562567807adaf3c2d3fa1b4b5d81c2f1144006f32aa2fd"
     },
     {
       "path": "search/title-42.json",
@@ -6437,7 +6437,7 @@
     {
       "path": "search/title-46a.json",
       "bytes": 134241,
-      "sha256": "83e8199030a0911c1684fe0782035305045eec729fc707f5c995f705968291fc"
+      "sha256": "0b5ed8dc6b8d3fe7f849668c0b9b0b47c22b347d663fdf686f5d422ae6d539ac"
     },
     {
       "path": "search/title-46b.json",

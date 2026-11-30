@@ -269,26 +269,6 @@
       }
     },
     {
-      "id": "section-32-7aa",
-      "citation": "32-7aa",
-      "citations": [
-        "32-7aa"
-      ],
-      "heading": "Sec. 32-7aa. Pilot program for establishment or expansion of makerspaces.",
-      "chapter": {
-        "id": "chapter-578",
-        "number": "578",
-        "name": "Department of Economic and Community Development"
-      },
-      "status": "active",
-      "text": "(a) For the purposes of this section:\n\n(1) “Financial assistance” means any and all forms of grants, loans or other forms of financing.\n\n(2) “Makerspace” means a community space that (A) provides access to tools, technology or educational materials for entrepreneurs, (B) results in the prototyping, creation, production or assembly of tangible personal property, and (C) supports the development of educational opportunities for personal growth, workforce training and early-stage business ventures.\n\n(b) Not later than January 1, 2026, the Commissioner of Economic and Community Development shall establish and administer a pilot program to provide financial assistance to eligible entities for the establishment or expansion of makerspaces in the state that may serve as models for self-sustaining makerspaces. Such financial assistance shall be used for the costs of such establishment or expansion, including, but not limited to, planning activities, operational costs and capital expenditures, but shall not be used for the personnel costs of any eligible entity. The commissioner shall (1) establish eligibility criteria and an application process for the program, and (2) explore means of funding such program, including, but not limited to, public-private partnerships, grant programs and federal funds or state funds.\n\n(c) Applications for participation in such pilot program shall be submitted in a form and manner prescribed by the commissioner. Each application shall include, but need not be limited to: (1) A description of the makerspace the applicant is seeking to establish or expand and that may serve as a model for self-sustaining makerspaces; (2) the amount of financial assistance requested by the applicant; and (3) any other information the commissioner deems necessary.\n\n(d) The total amount of financial assistance provided pursuant to the program shall not exceed five million dollars. The total amount of financial assistance provided to an eligible entity shall not exceed two hundred fifty thousand dollars per fiscal year.\n\n(e) The commissioner shall require each entity that receives financial assistance pursuant to the program to submit a report to the commissioner containing information regarding (1) the progress of the establishment or expansion of the makerspace proposed in such entity's application, and (2) any other information the commissioner deems necessary. Each such entity shall submit such report not later than two years after such entity receives financial assistance pursuant to the provisions of this section.\n\n(f) Not later than January 1, 2027, and annually thereafter, the commissioner shall submit a report, in accordance with the provisions of section 11-4a, containing an evaluation of the operation and effectiveness of the program to the joint standing committee of the General Assembly having cognizance of matters relating to commerce.",
-      "href": "?chapter=578&section=section-32-7aa",
-      "supplement": {
-        "editionYear": 2026,
-        "presentation": "new"
-      }
-    },
-    {
       "id": "section-32-7g",
       "citation": "32-7g",
       "citations": [
@@ -389,20 +369,20 @@
       }
     },
     {
-      "id": "section-32-9aaa",
-      "citation": "32-9aaa",
+      "id": "section-32-7aa",
+      "citation": "32-7aa",
       "citations": [
-        "32-9aaa"
+        "32-7aa"
       ],
-      "heading": "Sec. 32-9aaa. Grant program for nonprofit organizations that own or operate cultural and historic sites. Annual report.",
+      "heading": "Sec. 32-7aa. Pilot program for establishment or expansion of makerspaces.",
       "chapter": {
         "id": "chapter-578",
         "number": "578",
         "name": "Department of Economic and Community Development"
       },
       "status": "active",
-      "text": "(a) The Commissioner of Economic and Community Development shall establish, within available resources, a program to provide grants-in-aid to nonprofit organizations that own or operate cultural and historic sites in the state for the purposes of making capital improvements. The commissioner shall (1) develop eligibility criteria and application forms, and (2) accept applications for such grants-in-aid on a continuing basis.\n\n(b) Not later than January 1, 2026, and annually thereafter, the Commissioner of Economic and Community Development shall submit a report, in accordance with the provisions of section 11-4a, to the joint standing committee of the General Assembly having cognizance of matters relating to finance, revenue and bonding. Such report shall include (1) the number of applications received by the commissioner during the previous calendar year for a grant-in-aid pursuant to subsection (a) of this section, and (2) the total amount of funds requested in such applications.",
-      "href": "?chapter=578&section=section-32-9aaa",
+      "text": "(a) For the purposes of this section:\n\n(1) “Financial assistance” means any and all forms of grants, loans or other forms of financing.\n\n(2) “Makerspace” means a community space that (A) provides access to tools, technology or educational materials for entrepreneurs, (B) results in the prototyping, creation, production or assembly of tangible personal property, and (C) supports the development of educational opportunities for personal growth, workforce training and early-stage business ventures.\n\n(b) Not later than January 1, 2026, the Commissioner of Economic and Community Development shall establish and administer a pilot program to provide financial assistance to eligible entities for the establishment or expansion of makerspaces in the state that may serve as models for self-sustaining makerspaces. Such financial assistance shall be used for the costs of such establishment or expansion, including, but not limited to, planning activities, operational costs and capital expenditures, but shall not be used for the personnel costs of any eligible entity. The commissioner shall (1) establish eligibility criteria and an application process for the program, and (2) explore means of funding such program, including, but not limited to, public-private partnerships, grant programs and federal funds or state funds.\n\n(c) Applications for participation in such pilot program shall be submitted in a form and manner prescribed by the commissioner. Each application shall include, but need not be limited to: (1) A description of the makerspace the applicant is seeking to establish or expand and that may serve as a model for self-sustaining makerspaces; (2) the amount of financial assistance requested by the applicant; and (3) any other information the commissioner deems necessary.\n\n(d) The total amount of financial assistance provided pursuant to the program shall not exceed five million dollars. The total amount of financial assistance provided to an eligible entity shall not exceed two hundred fifty thousand dollars per fiscal year.\n\n(e) The commissioner shall require each entity that receives financial assistance pursuant to the program to submit a report to the commissioner containing information regarding (1) the progress of the establishment or expansion of the makerspace proposed in such entity's application, and (2) any other information the commissioner deems necessary. Each such entity shall submit such report not later than two years after such entity receives financial assistance pursuant to the provisions of this section.\n\n(f) Not later than January 1, 2027, and annually thereafter, the commissioner shall submit a report, in accordance with the provisions of section 11-4a, containing an evaluation of the operation and effectiveness of the program to the joint standing committee of the General Assembly having cognizance of matters relating to commerce.",
+      "href": "?chapter=578&section=section-32-7aa",
       "supplement": {
         "editionYear": 2026,
         "presentation": "new"
@@ -449,6 +429,26 @@
       }
     },
     {
+      "id": "section-32-9z",
+      "citation": "32-9z",
+      "citations": [
+        "32-9z"
+      ],
+      "heading": "Sec. 32-9z. Greyfield revitalization account.",
+      "chapter": {
+        "id": "chapter-578",
+        "number": "578",
+        "name": "Department of Economic and Community Development"
+      },
+      "status": "active",
+      "text": "(a) There is established an account to be known as the “greyfield revitalization account”, which shall be a separate, nonlapsing account. There shall be deposited in the account: (1) The proceeds of bonds issued by the state for deposit into said account and used in accordance with this section; (2) interest or other income earned on the investment of moneys in the account; and (3) all funds required by law to be deposited in the account. Any balance remaining in the account at the end of any fiscal year shall be carried forward in the account for the fiscal year next succeeding.\n\n(b) All moneys received in consideration of financial assistance, including payments of principal and interest on any loans made pursuant to section 32-9y, shall be credited to the account and shall become part of the assets of the account.\n\n(c) Notwithstanding any provision of the general statutes, proceeds from the sale of bonds available pursuant to subdivision (1) of subsection (b) of section 4-66c, may, with the approval of the Governor and the State Bond Commission, be used to capitalize the account.\n\n(d) The Commissioner of Economic and Community Development may use funds in the account (1) to provide financial assistance for the greyfield revitalization program established in section 32-9y, and (2) for administrative costs not to exceed five per cent of such funds.",
+      "href": "?chapter=578&section=section-32-9z",
+      "supplement": {
+        "editionYear": 2026,
+        "presentation": "new"
+      }
+    },
+    {
       "id": "section-32-9yy",
       "citation": "32-9yy",
       "citations": [
@@ -469,20 +469,20 @@
       }
     },
     {
-      "id": "section-32-9z",
-      "citation": "32-9z",
+      "id": "section-32-9aaa",
+      "citation": "32-9aaa",
       "citations": [
-        "32-9z"
+        "32-9aaa"
       ],
-      "heading": "Sec. 32-9z. Greyfield revitalization account.",
+      "heading": "Sec. 32-9aaa. Grant program for nonprofit organizations that own or operate cultural and historic sites. Annual report.",
       "chapter": {
         "id": "chapter-578",
         "number": "578",
         "name": "Department of Economic and Community Development"
       },
       "status": "active",
-      "text": "(a) There is established an account to be known as the “greyfield revitalization account”, which shall be a separate, nonlapsing account. There shall be deposited in the account: (1) The proceeds of bonds issued by the state for deposit into said account and used in accordance with this section; (2) interest or other income earned on the investment of moneys in the account; and (3) all funds required by law to be deposited in the account. Any balance remaining in the account at the end of any fiscal year shall be carried forward in the account for the fiscal year next succeeding.\n\n(b) All moneys received in consideration of financial assistance, including payments of principal and interest on any loans made pursuant to section 32-9y, shall be credited to the account and shall become part of the assets of the account.\n\n(c) Notwithstanding any provision of the general statutes, proceeds from the sale of bonds available pursuant to subdivision (1) of subsection (b) of section 4-66c, may, with the approval of the Governor and the State Bond Commission, be used to capitalize the account.\n\n(d) The Commissioner of Economic and Community Development may use funds in the account (1) to provide financial assistance for the greyfield revitalization program established in section 32-9y, and (2) for administrative costs not to exceed five per cent of such funds.",
-      "href": "?chapter=578&section=section-32-9z",
+      "text": "(a) The Commissioner of Economic and Community Development shall establish, within available resources, a program to provide grants-in-aid to nonprofit organizations that own or operate cultural and historic sites in the state for the purposes of making capital improvements. The commissioner shall (1) develop eligibility criteria and application forms, and (2) accept applications for such grants-in-aid on a continuing basis.\n\n(b) Not later than January 1, 2026, and annually thereafter, the Commissioner of Economic and Community Development shall submit a report, in accordance with the provisions of section 11-4a, to the joint standing committee of the General Assembly having cognizance of matters relating to finance, revenue and bonding. Such report shall include (1) the number of applications received by the commissioner during the previous calendar year for a grant-in-aid pursuant to subsection (a) of this section, and (2) the total amount of funds requested in such applications.",
+      "href": "?chapter=578&section=section-32-9aaa",
       "supplement": {
         "editionYear": 2026,
         "presentation": "new"
@@ -549,26 +549,6 @@
       }
     },
     {
-      "id": "section-32-41kk",
-      "citation": "32-41kk",
-      "citations": [
-        "32-41kk"
-      ],
-      "heading": "Sec. 32-41kk. (Formerly Sec. 19a-32e). Regenerative Medicine Research Fund. Application for financial assistance. Available funding.",
-      "chapter": {
-        "id": "chapter-581",
-        "number": "581",
-        "name": "Innovation Capital Act of 1989. Connecticut Innovations, Incorporated"
-      },
-      "status": "active",
-      "text": "(a) There is established the “Regenerative Medicine Research Fund”, which shall be a separate, nonlapsing account. The fund may contain any moneys required or permitted by law to be deposited in the fund and any funds received from any public or private contributions, gifts, grants, donations, bequests or devises to the fund. The chief executive officer of Connecticut Innovations, Incorporated, (1) shall award financial assistance from the fund in accordance with the provisions of subsection (b) of this section, and (2) may enter into agreements with other entities, including, but not limited to, the government of any state or foreign country for the purpose of advancing research collaboration opportunities for recipients of financial assistance under this section.\n\n(b) The chief executive officer of Connecticut Innovations, Incorporated, shall develop an application for financial assistance under this section for the purpose of conducting regenerative medicine research and may receive applications from eligible institutions for such financial assistance. The chief executive officer of Connecticut Innovations, Incorporated, shall require any applicant for financial assistance under this section to conduct regenerative medicine research to submit (1) a complete description of the applicant's organization, (2) the applicant's plans for regenerative medicine research and proposed funding for such research from sources other than the state, (3) proposed arrangements concerning financial benefits to the state as a result of any patent, royalty payment or similar rights developing from any proposed research made possible by the awarding of such financial assistance, and (4) a form attesting to compliance with subsections (c) and (d) of section 32-41jj if the regenerative medicine research involves the use of embryonic stem cells.\n\n(c) Commencing with the fiscal year ending June 30, 2006, and for each of the thirteen consecutive fiscal years thereafter, until the fiscal year ending June 30, 2019, funds shall be available from the Regenerative Medicine Research Fund for financial assistance to eligible institutions for the purpose of conducting regenerative medicine research. Any funds not used for such financial assistance during a fiscal year shall be carried forward for the fiscal year next succeeding for such financial assistance.",
-      "href": "?chapter=581&section=section-32-41kk",
-      "supplement": {
-        "editionYear": 2026,
-        "presentation": "amended"
-      }
-    },
-    {
       "id": "section-32-41q",
       "citation": "32-41q",
       "citations": [
@@ -623,6 +603,26 @@
       "status": "active",
       "text": "(a) There is established an account to be known as the “preseed financing account”, which shall be a separate, nonlapsing account. The account shall contain any moneys required by law to be deposited in the account. Moneys in the account shall be expended by Connecticut Innovations, Incorporated, for the purposes of providing preseed financing pursuant to the program established in subsection (b) of this section.\n\n(b) Connecticut Innovations, Incorporated, shall establish a program to provide preseed financing for Connecticut businesses, which shall include, but not be limited to, financial assistance for the development of proof of concepts and support services. Financial assistance shall not exceed one hundred fifty thousand dollars per eligible business. An eligible business shall (1) be principally located in Connecticut, (2) have not less than seventy-five per cent of its employees working in Connecticut, and (3) demonstrate private investment dollars of not less than fifty cents for every dollar of financial assistance sought from the program established pursuant to this section. For the purposes of this subsection, “private investment dollars” shall include funds from a public institution of higher education, except those funds derived from state appropriations or student tuition and fees, that are used to assist in the commercialization of technology owned by a public university.\n\n(c) The corporation may enter into an agreement, pursuant to chapter 55a, with a nonprofit corporation providing services and resources to entrepreneurs and businesses to operate such program.",
       "href": "?chapter=581&section=section-32-41x",
+      "supplement": {
+        "editionYear": 2026,
+        "presentation": "amended"
+      }
+    },
+    {
+      "id": "section-32-41kk",
+      "citation": "32-41kk",
+      "citations": [
+        "32-41kk"
+      ],
+      "heading": "Sec. 32-41kk. (Formerly Sec. 19a-32e). Regenerative Medicine Research Fund. Application for financial assistance. Available funding.",
+      "chapter": {
+        "id": "chapter-581",
+        "number": "581",
+        "name": "Innovation Capital Act of 1989. Connecticut Innovations, Incorporated"
+      },
+      "status": "active",
+      "text": "(a) There is established the “Regenerative Medicine Research Fund”, which shall be a separate, nonlapsing account. The fund may contain any moneys required or permitted by law to be deposited in the fund and any funds received from any public or private contributions, gifts, grants, donations, bequests or devises to the fund. The chief executive officer of Connecticut Innovations, Incorporated, (1) shall award financial assistance from the fund in accordance with the provisions of subsection (b) of this section, and (2) may enter into agreements with other entities, including, but not limited to, the government of any state or foreign country for the purpose of advancing research collaboration opportunities for recipients of financial assistance under this section.\n\n(b) The chief executive officer of Connecticut Innovations, Incorporated, shall develop an application for financial assistance under this section for the purpose of conducting regenerative medicine research and may receive applications from eligible institutions for such financial assistance. The chief executive officer of Connecticut Innovations, Incorporated, shall require any applicant for financial assistance under this section to conduct regenerative medicine research to submit (1) a complete description of the applicant's organization, (2) the applicant's plans for regenerative medicine research and proposed funding for such research from sources other than the state, (3) proposed arrangements concerning financial benefits to the state as a result of any patent, royalty payment or similar rights developing from any proposed research made possible by the awarding of such financial assistance, and (4) a form attesting to compliance with subsections (c) and (d) of section 32-41jj if the regenerative medicine research involves the use of embryonic stem cells.\n\n(c) Commencing with the fiscal year ending June 30, 2006, and for each of the thirteen consecutive fiscal years thereafter, until the fiscal year ending June 30, 2019, funds shall be available from the Regenerative Medicine Research Fund for financial assistance to eligible institutions for the purpose of conducting regenerative medicine research. Any funds not used for such financial assistance during a fiscal year shall be carried forward for the fiscal year next succeeding for such financial assistance.",
+      "href": "?chapter=581&section=section-32-41kk",
       "supplement": {
         "editionYear": 2026,
         "presentation": "amended"

@@ -746,6 +746,46 @@
       }
     },
     {
+      "id": "section-3-123f",
+      "citation": "3-123f",
+      "citations": [
+        "3-123f"
+      ],
+      "heading": "Sec. 3-123f. Capital reserve accounts for the constituent units of the state system of higher education.",
+      "chapter": {
+        "id": "chapter-034",
+        "number": "034",
+        "name": "Comptroller"
+      },
+      "status": "active",
+      "text": "The State Comptroller shall establish a separate, nonlapsing capital reserve account for each constituent unit of the state system of higher education. The proceeds of the sale, pursuant to section 4b-21, of any surplus land or interest in land of any constituent unit of the state system of higher education shall upon deposit in the General Fund be credited to the capital reserve account of the appropriate constituent unit for the purpose of capital projects authorized by the constituent unit.",
+      "href": "?chapter=034&section=section-3-123f",
+      "supplement": {
+        "editionYear": 2026,
+        "presentation": "amended"
+      }
+    },
+    {
+      "id": "section-3-123l",
+      "citation": "3-123l",
+      "citations": [
+        "3-123l"
+      ],
+      "heading": "Sec. 3-123 l . Funding for fringe benefit cost differential re The University of Connecticut Health Center employees.",
+      "chapter": {
+        "id": "chapter-034",
+        "number": "034",
+        "name": "Comptroller"
+      },
+      "status": "repealed",
+      "text": "Section 3-123 l is repealed, effective July 1, 2025.",
+      "href": "?chapter=034&section=section-3-123l",
+      "supplement": {
+        "editionYear": 2026,
+        "presentation": "repealed"
+      }
+    },
+    {
       "id": "section-3-123aaa",
       "citation": "3-123aaa",
       "citations": [
@@ -803,46 +843,6 @@
       "supplement": {
         "editionYear": 2026,
         "presentation": "amended"
-      }
-    },
-    {
-      "id": "section-3-123f",
-      "citation": "3-123f",
-      "citations": [
-        "3-123f"
-      ],
-      "heading": "Sec. 3-123f. Capital reserve accounts for the constituent units of the state system of higher education.",
-      "chapter": {
-        "id": "chapter-034",
-        "number": "034",
-        "name": "Comptroller"
-      },
-      "status": "active",
-      "text": "The State Comptroller shall establish a separate, nonlapsing capital reserve account for each constituent unit of the state system of higher education. The proceeds of the sale, pursuant to section 4b-21, of any surplus land or interest in land of any constituent unit of the state system of higher education shall upon deposit in the General Fund be credited to the capital reserve account of the appropriate constituent unit for the purpose of capital projects authorized by the constituent unit.",
-      "href": "?chapter=034&section=section-3-123f",
-      "supplement": {
-        "editionYear": 2026,
-        "presentation": "amended"
-      }
-    },
-    {
-      "id": "section-3-123l",
-      "citation": "3-123l",
-      "citations": [
-        "3-123l"
-      ],
-      "heading": "Sec. 3-123 l . Funding for fringe benefit cost differential re The University of Connecticut Health Center employees.",
-      "chapter": {
-        "id": "chapter-034",
-        "number": "034",
-        "name": "Comptroller"
-      },
-      "status": "repealed",
-      "text": "Section 3-123 l is repealed, effective July 1, 2025.",
-      "href": "?chapter=034&section=section-3-123l",
-      "supplement": {
-        "editionYear": 2026,
-        "presentation": "repealed"
       }
     },
     {

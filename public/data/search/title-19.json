@@ -84,7 +84,12 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred",
+        "obsolete"
+      ],
       "text": "Sections 19-1 to 19-66g , inclusive, have been transferred, repealed or deemed obsolete.\n\nNote: These sections were formerly published as chapter 333.",
       "href": "?chapter=333&section=group-19-1-to-19-2-to-19-3-to-19-4-to-19-5-to-19-6-to-19-7-to-19-8-to-19-9-to-19-10-to-19-11-to-19-12-to-19-13-to-19-14-to-19-15-to-19-16-to-19-17-to-19-18-to-19-19-to-19-20-to-19-21-to-19-22-to-19-23-to-19-24-to-19-25-to-19-26-to-19-27-to-19-28-to-19-29-to-19-30-to-19-31-to-19-32-to-19-33-to-19-34-to-19-35-to-19-36-to-19-37-to-19-38-to-19-39-to-19-40-to-19-41-to-19-42-to-19-43-to-19-44-to-19-45-to-19-46-to-19-47-to-19-48-to-19-49-to-19-50-to-19-51-to-19-52-to-19-53-to-19-54-to-19-55-to-19-56-to-19-57-to-19-58-to-19-59-to-19-60-to-19-61-to-19-62-to-19-63-to-19-64-to-19-65-to-19-66-to-19-66g"
     },
@@ -106,7 +111,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-67 to 19-73 , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 334.",
       "href": "?chapter=333&section=group-19-67-to-19-68-to-19-69-to-19-70-to-19-71-to-19-72-to-19-73"
     },
@@ -141,7 +150,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-73a to 19-73t , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 334a.",
       "href": "?chapter=333&section=group-19-73a-to-19-73b-to-19-73c-to-19-73d-to-19-73e-to-19-73f-to-19-73g-to-19-73h-to-19-73i-to-19-73j-to-19-73k-to-19-73l-to-19-73m-to-19-73n-to-19-73o-to-19-73p-to-19-73q-to-19-73r-to-19-73s-to-19-73t"
     },
@@ -178,7 +191,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-73u to 19-73pp , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 334b.",
       "href": "?chapter=333&section=group-19-73u-to-19-73v-to-19-73w-to-19-73x-to-19-73y-to-19-73z-to-19-73aa-to-19-73bb-to-19-73cc-to-19-73dd-to-19-73ee-to-19-73ff-to-19-73gg-to-19-73hh-to-19-73ii-to-19-73jj-to-19-73kk-to-19-73ll-to-19-73mm-to-19-73nn-to-19-73oo-to-19-73pp"
     },
@@ -224,7 +241,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-74 to 19-104 , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 335.",
       "href": "?chapter=333&section=group-19-74-to-19-75-to-19-76-to-19-77-to-19-78-to-19-79-to-19-80-to-19-81-to-19-82-to-19-83-to-19-84-to-19-85-to-19-86-to-19-87-to-19-88-to-19-89-to-19-90-to-19-91-to-19-92-to-19-93-to-19-94-to-19-95-to-19-96-to-19-97-to-19-98-to-19-99-to-19-100-to-19-101-to-19-102-to-19-103-to-19-104"
     },
@@ -246,7 +267,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-105 to 19-111 , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 336.",
       "href": "?chapter=333&section=group-19-105-to-19-106-to-19-107-to-19-108-to-19-109-to-19-110-to-19-111"
     },
@@ -288,7 +309,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-112 to 19-138 , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 337.",
       "href": "?chapter=333&section=group-19-112-to-19-113-to-19-114-to-19-115-to-19-116-to-19-117-to-19-118-to-19-119-to-19-120-to-19-121-to-19-122-to-19-123-to-19-124-to-19-125-to-19-126-to-19-127-to-19-128-to-19-129-to-19-130-to-19-131-to-19-132-to-19-133-to-19-134-to-19-135-to-19-136-to-19-137-to-19-138"
     },
@@ -304,7 +329,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Section 19-138a has been transferred.\n\nNote: This section was formerly published as chapter 337a.",
       "href": "?chapter=333&section=section-19-138a"
     },
@@ -326,7 +351,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-139 to 19-145 , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 338.",
       "href": "?chapter=333&section=group-19-139-to-19-140-to-19-141-to-19-142-to-19-143-to-19-144-to-19-145"
     },
@@ -360,7 +389,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-146 to 19-164 , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 339.",
       "href": "?chapter=333&section=group-19-146-to-19-147-to-19-148-to-19-149-to-19-150-to-19-151-to-19-152-to-19-153-to-19-154-to-19-155-to-19-156-to-19-157-to-19-158-to-19-159-to-19-160-to-19-161-to-19-162-to-19-163-to-19-164"
     },
@@ -381,7 +410,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-165 to 19-169o , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 340. Chapters 340a, 340b and 340c were reserved for future use.",
       "href": "?chapter=333&section=group-19-165-to-19-166-to-19-167-to-19-168-to-19-169-to-19-169o"
     },
@@ -399,7 +428,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-169p to 19-169r , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 340d.",
       "href": "?chapter=333&section=group-19-169p-to-19-169q-to-19-169r"
     },
@@ -456,7 +485,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-170 to 19-210 l , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 341.",
       "href": "?chapter=333&section=group-19-170-to-19-171-to-19-172-to-19-173-to-19-174-to-19-175-to-19-176-to-19-177-to-19-178-to-19-179-to-19-180-to-19-181-to-19-182-to-19-183-to-19-184-to-19-185-to-19-186-to-19-187-to-19-188-to-19-189-to-19-190-to-19-191-to-19-192-to-19-193-to-19-194-to-19-195-to-19-196-to-19-197-to-19-198-to-19-199-to-19-200-to-19-201-to-19-202-to-19-203-to-19-204-to-19-205-to-19-206-to-19-207-to-19-208-to-19-209-to-19-210-to-19-210l"
     },
@@ -500,7 +533,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-211 to 19-239 , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 342.",
       "href": "?chapter=333&section=group-19-211-to-19-212-to-19-213-to-19-214-to-19-215-to-19-216-to-19-217-to-19-218-to-19-219-to-19-220-to-19-221-to-19-222-to-19-223-to-19-224-to-19-225-to-19-226-to-19-227-to-19-228-to-19-229-to-19-230-to-19-231-to-19-232-to-19-233-to-19-234-to-19-235-to-19-236-to-19-237-to-19-238-to-19-239"
     },
@@ -519,7 +552,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-240 to 19-243 , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 343.",
       "href": "?chapter=333&section=group-19-240-to-19-241-to-19-242-to-19-243"
     },
@@ -588,7 +625,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-269 to 19-282 , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 345.",
       "href": "?chapter=333&section=group-19-269-to-19-270-to-19-271-to-19-272-to-19-273-to-19-274-to-19-275-to-19-276-to-19-277-to-19-278-to-19-279-to-19-280-to-19-281-to-19-282"
     },
@@ -612,7 +649,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-283 to 19-291 , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 346.",
       "href": "?chapter=333&section=group-19-283-to-19-284-to-19-285-to-19-286-to-19-287-to-19-288-to-19-289-to-19-290-to-19-291"
     },
@@ -628,7 +665,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Section 19-292 has been transferred.\n\nNote: This section was formerly published as chapter 347.",
       "href": "?chapter=333&section=section-19-292"
     },
@@ -660,7 +697,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-293 to 19-309 , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 348.",
       "href": "?chapter=333&section=group-19-293-to-19-294-to-19-295-to-19-296-to-19-297-to-19-298-to-19-299-to-19-300-to-19-301-to-19-302-to-19-303-to-19-304-to-19-305-to-19-306-to-19-307-to-19-308-to-19-309"
     },
@@ -681,7 +722,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-310 to 19-315 , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 349.",
       "href": "?chapter=333&section=group-19-310-to-19-311-to-19-312-to-19-313-to-19-314-to-19-315"
     },
@@ -705,7 +746,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-316 to 19-323j , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 350. Chapter 350a was reserved for future use.",
       "href": "?chapter=333&section=group-19-316-to-19-317-to-19-318-to-19-319-to-19-320-to-19-321-to-19-322-to-19-323-to-19-323j"
     },
@@ -736,7 +777,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-323k to 19-323z , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 350b.",
       "href": "?chapter=333&section=group-19-323k-to-19-323l-to-19-323m-to-19-323n-to-19-323o-to-19-323p-to-19-323q-to-19-323r-to-19-323s-to-19-323t-to-19-323u-to-19-323v-to-19-323w-to-19-323x-to-19-323y-to-19-323z"
     },
@@ -769,7 +810,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-324 to 19-341 , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 351.",
       "href": "?chapter=333&section=group-19-324-to-19-325-to-19-326-to-19-327-to-19-328-to-19-329-to-19-330-to-19-331-to-19-332-to-19-333-to-19-334-to-19-335-to-19-336-to-19-337-to-19-338-to-19-339-to-19-340-to-19-341"
     },
@@ -794,7 +839,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-341a to 19-341j , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 351a.",
       "href": "?chapter=333&section=group-19-341a-to-19-341b-to-19-341c-to-19-341d-to-19-341e-to-19-341f-to-19-341g-to-19-341h-to-19-341i-to-19-341j"
     },
@@ -844,7 +889,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-342 to 19-375a , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 352.",
       "href": "?chapter=333&section=group-19-342-to-19-343-to-19-344-to-19-345-to-19-346-to-19-347-to-19-348-to-19-349-to-19-350-to-19-351-to-19-352-to-19-353-to-19-354-to-19-355-to-19-356-to-19-357-to-19-358-to-19-359-to-19-360-to-19-361-to-19-362-to-19-363-to-19-364-to-19-365-to-19-366-to-19-367-to-19-368-to-19-369-to-19-370-to-19-371-to-19-372-to-19-373-to-19-374-to-19-375-to-19-375a"
     },
@@ -879,7 +928,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-376 to 19-394g , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 353.",
       "href": "?chapter=333&section=group-19-376-to-19-377-to-19-378-to-19-379-to-19-380-to-19-381-to-19-382-to-19-383-to-19-384-to-19-385-to-19-386-to-19-387-to-19-388-to-19-389-to-19-390-to-19-391-to-19-392-to-19-393-to-19-394-to-19-394g"
     },
@@ -903,7 +956,12 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred",
+        "obsolete"
+      ],
       "text": "Sections 19-395 to 19-403 , inclusive, have been transferred, repealed or deemed obsolete.\n\nNote: These sections were formerly published as chapter 354.",
       "href": "?chapter=333&section=group-19-395-to-19-396-to-19-397-to-19-398-to-19-399-to-19-400-to-19-401-to-19-402-to-19-403"
     },
@@ -934,7 +992,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-403a to 19-403p , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 354a.",
       "href": "?chapter=333&section=group-19-403a-to-19-403b-to-19-403c-to-19-403d-to-19-403e-to-19-403f-to-19-403g-to-19-403h-to-19-403i-to-19-403j-to-19-403k-to-19-403l-to-19-403m-to-19-403n-to-19-403o-to-19-403p"
     },
@@ -956,7 +1018,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-404 to 19-409e , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 355.",
       "href": "?chapter=333&section=group-19-404-to-19-405-to-19-406-to-19-407-to-19-408-to-19-409-to-19-409e"
     },
@@ -980,7 +1046,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-410 to 19-418 , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 356.",
       "href": "?chapter=333&section=group-19-410-to-19-411-to-19-412-to-19-413-to-19-414-to-19-415-to-19-416-to-19-417-to-19-418"
     },
@@ -1009,7 +1079,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-418a to 19-418n , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 356a.",
       "href": "?chapter=333&section=group-19-418a-to-19-418b-to-19-418c-to-19-418d-to-19-418e-to-19-418f-to-19-418g-to-19-418h-to-19-418i-to-19-418j-to-19-418k-to-19-418l-to-19-418m-to-19-418n"
     },
@@ -1031,7 +1101,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-419 to 19-425 , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 357.",
       "href": "?chapter=333&section=group-19-419-to-19-420-to-19-421-to-19-422-to-19-423-to-19-424-to-19-425"
     },
@@ -1063,7 +1137,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-426 to 19-442 , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 358.",
       "href": "?chapter=333&section=group-19-426-to-19-427-to-19-428-to-19-429-to-19-430-to-19-431-to-19-432-to-19-433-to-19-434-to-19-435-to-19-436-to-19-437-to-19-438-to-19-439-to-19-440-to-19-441-to-19-442"
     },
@@ -1141,7 +1219,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-443 to 19-504j , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 359.",
       "href": "?chapter=333&section=group-19-443-to-19-444-to-19-445-to-19-446-to-19-447-to-19-448-to-19-449-to-19-450-to-19-451-to-19-452-to-19-453-to-19-454-to-19-455-to-19-456-to-19-457-to-19-458-to-19-459-to-19-460-to-19-461-to-19-462-to-19-463-to-19-464-to-19-465-to-19-466-to-19-467-to-19-468-to-19-469-to-19-470-to-19-471-to-19-472-to-19-473-to-19-474-to-19-475-to-19-476-to-19-477-to-19-478-to-19-479-to-19-480-to-19-481-to-19-482-to-19-483-to-19-484-to-19-485-to-19-486-to-19-487-to-19-488-to-19-489-to-19-490-to-19-491-to-19-492-to-19-493-to-19-494-to-19-495-to-19-496-to-19-497-to-19-498-to-19-499-to-19-500-to-19-501-to-19-502-to-19-503-to-19-504-to-19-504j"
     },
@@ -1169,7 +1251,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-504k to 19-504w , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 359a.",
       "href": "?chapter=333&section=group-19-504k-to-19-504l-to-19-504m-to-19-504n-to-19-504o-to-19-504p-to-19-504q-to-19-504r-to-19-504s-to-19-504t-to-19-504u-to-19-504v-to-19-504w"
     },
@@ -1202,7 +1284,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-505 to 19-522 , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 360.",
       "href": "?chapter=333&section=group-19-505-to-19-506-to-19-507-to-19-508-to-19-509-to-19-510-to-19-511-to-19-512-to-19-513-to-19-514-to-19-515-to-19-516-to-19-517-to-19-518-to-19-519-to-19-520-to-19-521-to-19-522"
     },
@@ -1219,7 +1305,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-523 and 19-524 have been transferred.\n\nNote: These sections were formerly published as chapter 361.",
       "href": "?chapter=333&section=group-19-523-to-19-524"
     },
@@ -1249,7 +1335,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-524a to 19-524o , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 361a.",
       "href": "?chapter=333&section=group-19-524a-to-19-524b-to-19-524c-to-19-524d-to-19-524e-to-19-524f-to-19-524g-to-19-524h-to-19-524i-to-19-524j-to-19-524k-to-19-524l-to-19-524m-to-19-524n-to-19-524o"
     },
@@ -1289,7 +1375,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-524p to 19-524nn , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 361b.",
       "href": "?chapter=333&section=group-19-524p-to-19-524q-to-19-524r-to-19-524s-to-19-524t-to-19-524u-to-19-524v-to-19-524w-to-19-524x-to-19-524y-to-19-524z-to-19-524aa-to-19-524bb-to-19-524cc-to-19-524dd-to-19-524ee-to-19-524ff-to-19-524gg-to-19-524hh-to-19-524ii-to-19-524jj-to-19-524kk-to-19-524ll-to-19-524mm-to-19-524nn"
     },
@@ -1318,7 +1404,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-525 to 19-538 , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 362.",
       "href": "?chapter=333&section=group-19-525-to-19-526-to-19-527-to-19-528-to-19-529-to-19-530-to-19-531-to-19-532-to-19-533-to-19-534-to-19-535-to-19-536-to-19-537-to-19-538"
     },
@@ -1343,7 +1429,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-539 to 19-548 , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 363.",
       "href": "?chapter=333&section=group-19-539-to-19-540-to-19-541-to-19-542-to-19-543-to-19-544-to-19-545-to-19-546-to-19-547-to-19-548"
     },
@@ -1367,7 +1457,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-549 to 19-557 , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 364.",
       "href": "?chapter=333&section=group-19-549-to-19-550-to-19-551-to-19-552-to-19-553-to-19-554-to-19-555-to-19-556-to-19-557"
     },
@@ -1394,7 +1484,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-558 to 19-569 , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 365.",
       "href": "?chapter=333&section=group-19-558-to-19-559-to-19-560-to-19-561-to-19-562-to-19-563-to-19-564-to-19-565-to-19-566-to-19-567-to-19-568-to-19-569"
     },
@@ -1423,7 +1513,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-569a to 19-569n , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 365a.",
       "href": "?chapter=333&section=group-19-569a-to-19-569b-to-19-569c-to-19-569d-to-19-569e-to-19-569f-to-19-569g-to-19-569h-to-19-569i-to-19-569j-to-19-569k-to-19-569l-to-19-569m-to-19-569n"
     },
@@ -1445,7 +1539,7 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "transferred",
       "text": "Sections 19-570 to 19-575g , inclusive, have been transferred.\n\nNote: These sections were formerly published as chapter 366.",
       "href": "?chapter=333&section=group-19-570-to-19-571-to-19-572-to-19-573-to-19-574-to-19-575-to-19-575g"
     },
@@ -1512,7 +1606,11 @@
         "number": "333",
         "name": "Chapters 333–367 Public Health and Safety"
       },
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "text": "Sections 19-576 to 19-626d , inclusive, have been transferred or repealed.\n\nNote: These sections were formerly published as chapter 367.",
       "href": "?chapter=333&section=group-19-576-to-19-577-to-19-578-to-19-579-to-19-580-to-19-581-to-19-582-to-19-583-to-19-584-to-19-585-to-19-586-to-19-587-to-19-588-to-19-589-to-19-590-to-19-591-to-19-592-to-19-593-to-19-594-to-19-595-to-19-596-to-19-597-to-19-598-to-19-599-to-19-600-to-19-601-to-19-602-to-19-603-to-19-604-to-19-605-to-19-606-to-19-607-to-19-608-to-19-609-to-19-610-to-19-611-to-19-612-to-19-613-to-19-614-to-19-615-to-19-616-to-19-617-to-19-618-to-19-619-to-19-620-to-19-621-to-19-622-to-19-623-to-19-624-to-19-625-to-19-626-to-19-626d"
     }

@@ -21,7 +21,11 @@
       ],
       "heading": "Secs. 38-1, 38-1a and 38-2. Definitions. Penalty.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-1_38-1a_and_38-2",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 38-1 , 38-1a and 38-2 have been transferred or repealed.",
@@ -58,7 +62,11 @@
       ],
       "heading": "Secs. 38-3 to 38-19. Insurance Commissioner.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-3_to_38-19",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 38-3 to 38-19 , inclusive, have been transferred or repealed.",
@@ -84,7 +92,7 @@
       ],
       "heading": "Secs. 38-19a to 38-19f. Peer review and malpractice screening panel.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-19a_to_38-19f",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 38-19a to 38-19f , inclusive, have been transferred.",
@@ -154,7 +162,11 @@
       ],
       "heading": "Secs. 38-20 to 38-68r. Insurance.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-20_to_38-68r",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 38-20 to 38-68r , inclusive, have been transferred or repealed.",
@@ -180,7 +192,7 @@
       ],
       "heading": "Secs. 38-68s to 38-68x. Readable language in insurance policies.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-68s_to_38-68x",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 38-68s to 38-68x , inclusive, have been transferred.",
@@ -225,7 +237,11 @@
       ],
       "heading": "Secs. 38-69 to 38-92cc. Insurance agents, brokers, adjusters, appraisers, consultants and administrators.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-69_to_38-92cc",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 38-69 to 38-92cc , inclusive, have been transferred or repealed.",
@@ -268,7 +284,11 @@
       ],
       "heading": "Secs. 38-93 to 38-114h. Fire and marine insurance companies.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-93_to_38-114h",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 38-93 to 38-114h , inclusive, have been transferred or repealed.",
@@ -357,7 +377,11 @@
       ],
       "heading": "Secs. 38-130 to 38-163. Life insurance companies.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-130_to_38-163",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 38-130 to 38-163 , inclusive, have been transferred or repealed.",
@@ -400,7 +424,11 @@
       ],
       "heading": "Secs. 38-164 to 38-185y. Casualty, health, surety, animal and boiler insurance.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-164_to_38-185y",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 38-164 to 38-185y , inclusive, have been transferred or repealed.",
@@ -491,7 +519,7 @@
       ],
       "heading": "Secs. 38-201a to 38-201ii. Personal and commercial risk insurance rating practices.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-201a_to_38-201ii",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 38-201a to 38-201ii , inclusive, have been transferred.",
@@ -578,7 +606,11 @@
       ],
       "heading": "Secs. 38-206 to 38-248. Fraternal benefit societies.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-206_to_38-248",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 38-206 to 38-248 , inclusive, have been transferred or repealed.",
@@ -612,7 +644,7 @@
       ],
       "heading": "Secs. 38-249 to 38-262. Credit life, accident and health insurance.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-249_to_38-262",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 38-249 to 38-262 , inclusive, have been transferred.",
@@ -643,7 +675,11 @@
       ],
       "heading": "Secs. 38-262a to 38-262k. Group insurance.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-262a_to_38-262k",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 38-262a to 38-262k , inclusive, have been transferred or repealed.",
@@ -673,7 +709,11 @@
       ],
       "heading": "Secs. 38-263 to 38-272. Unauthorized Insurers Act.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-263_to_38-272",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 38-263 to 38-272 , inclusive, have been transferred or repealed.",
@@ -710,7 +750,7 @@
       ],
       "heading": "Secs. 38-273 to 38-289. Connecticut Insurance Guaranty Association Act.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-273_to_38-289",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 38-273 to 38-289 , inclusive, have been transferred.",
@@ -741,7 +781,7 @@
       ],
       "heading": "Secs. 38-290 to 38-300. Insurance premium finance companies.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-290_to_38-300",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 38-290 to 38-300 , inclusive, have been transferred.",
@@ -779,7 +819,7 @@
       ],
       "heading": "Secs. 38-301 to 38-318. Connecticut Life and Health Insurance Guaranty Association Act.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-301_to_38-318",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 38-301 to 38-318 , inclusive, have been transferred.",
@@ -833,7 +873,11 @@
       ],
       "heading": "Secs. 38-319 to 38-351a. No-fault motor vehicle insurance.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-319_to_38-351a",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 38-319 to 38-351a , inclusive, have been transferred or repealed.",
@@ -905,7 +949,11 @@
       ],
       "heading": "Secs. 38-370a to 38-370m. Professional liability insurance.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-370a_to_38-370m",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 38-370a to 38-370m , inclusive, have been transferred or repealed.",
@@ -977,7 +1025,7 @@
       ],
       "heading": "Secs. 38-371 to 38-400. Comprehensive health care plans.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-371_to_38-400",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 38-371 to 38-400 , inclusive, have been transferred.",
@@ -1017,7 +1065,7 @@
       ],
       "heading": "Secs. 38-401 to 38-420. Prepaid legal services.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-401_to_38-420",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 38-401 to 38-420 , inclusive, have been transferred.",
@@ -1116,7 +1164,7 @@
       ],
       "heading": "Secs. 38-421 to 38-499. Model Insurers Supervision, Rehabilitation and Liquidation Act.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-421_to_38-499",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 38-421 to 38-499 , inclusive, have been transferred.",
@@ -1166,7 +1214,7 @@
       ],
       "heading": "Secs. 38-500 to 38-529. Connecticut Insurance Information and Privacy Protection Act.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-500_to_38-529",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 38-500 to 38-529 , inclusive, have been transferred.",
@@ -1203,7 +1251,7 @@
       ],
       "heading": "Secs. 38-530 to 38-546. Liability risk retention groups.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_674-696.htm#secs_38-530_to_38-546",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 38-530 to 38-546 , inclusive, have been transferred.",

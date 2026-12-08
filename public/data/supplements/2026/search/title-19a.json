@@ -1031,6 +1031,26 @@
       }
     },
     {
+      "id": "section-19a-490r",
+      "citation": "19a-490r",
+      "citations": [
+        "19a-490r"
+      ],
+      "heading": "Sec. 19a-490r. Health care employer: Records and report re incidents of workplace violence.",
+      "chapter": {
+        "id": "chapter-368v",
+        "number": "368v",
+        "name": "Health Care Institutions"
+      },
+      "status": "active",
+      "text": "A health care employer shall maintain records that detail incidents of workplace violence and include the specific area or department of such employer's premises where the incident occurred. A health care employer shall report not later than February first annually to the Department of Public Health the number of workplace violence incidents occurring on the employer's premises during the preceding calendar year and the specific area or department where such incidents occurred.",
+      "href": "?chapter=368v&section=section-19a-490r",
+      "supplement": {
+        "editionYear": 2026,
+        "presentation": "amended"
+      }
+    },
+    {
       "id": "section-19a-490ii",
       "citation": "19a-490ii",
       "citations": [
@@ -1088,26 +1108,6 @@
       "supplement": {
         "editionYear": 2026,
         "presentation": "new"
-      }
-    },
-    {
-      "id": "section-19a-490r",
-      "citation": "19a-490r",
-      "citations": [
-        "19a-490r"
-      ],
-      "heading": "Sec. 19a-490r. Health care employer: Records and report re incidents of workplace violence.",
-      "chapter": {
-        "id": "chapter-368v",
-        "number": "368v",
-        "name": "Health Care Institutions"
-      },
-      "status": "active",
-      "text": "A health care employer shall maintain records that detail incidents of workplace violence and include the specific area or department of such employer's premises where the incident occurred. A health care employer shall report not later than February first annually to the Department of Public Health the number of workplace violence incidents occurring on the employer's premises during the preceding calendar year and the specific area or department where such incidents occurred.",
-      "href": "?chapter=368v&section=section-19a-490r",
-      "supplement": {
-        "editionYear": 2026,
-        "presentation": "amended"
       }
     },
     {

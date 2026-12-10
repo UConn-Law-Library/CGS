@@ -36,7 +36,7 @@ export function evaluateSecondaryRefresh(report, policy) {
     minimum("Fee-reference resolution", percent(number(after.feeRuleResolved, "resolved fee references"), number(after.feeRuleReferences, "fee references")), number(minimumResolution.feeRuleReferences, "policy fee-reference resolution"), "percent"),
     minimum("Index-reference resolution", percent(number(after.indexResolved, "resolved index references"), number(after.indexReferences, "index references")), number(minimumResolution.indexReferences, "policy index-reference resolution"), "percent")
   ];
-  const hasChanges = Object.values(changes).some((change) => change.added || change.removed || change.changed);
+  const hasChanges = Object.values(changes).some((change) => change.added || change.removed || change.changed || change.renumbered);
   return { passed: checks.every((check) => check.passed), hasChanges, checks };
 }
 

@@ -130,6 +130,8 @@ npm run review:secondary -- \
 
 The gate rejects implausibly small datasets, excessive removals, any Chart B rule removal, and citation-resolution regressions below the configured floors. Passing the gate does not publish data automatically; the diff and legal-source changes still require human review. The first reviewed dataset is now published under `public/data/secondary`, establishing the baseline for future refresh diffs.
 
+An index entry's ID includes its position under its heading, so one added or split entry gives every later entry there a new ID. The diff pairs those entries by heading, level, text, references, and cross-references, and reports them as **Renumbered**. They do not count toward the removal limit; an entry with no match does.
+
 ## Automated refresh runbook
 
 The `Review secondary sources refresh` GitHub Actions workflow runs Wednesdays at 11:43 UTC and can also be dispatched from **Actions → Review secondary sources refresh → Run workflow**. It:

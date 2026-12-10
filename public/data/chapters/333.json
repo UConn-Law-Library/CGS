@@ -85,7 +85,12 @@
       ],
       "heading": "Secs. 19-1 to 19-66g. Department of Health Services.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-1_to_19-66g",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred",
+        "obsolete"
+      ],
       "content": {
         "body": [
           "Sections 19-1 to 19-66g , inclusive, have been transferred, repealed or deemed obsolete.",
@@ -112,7 +117,11 @@
       ],
       "heading": "Secs. 19-67 to 19-73. Public health nursing.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-67_to_19-73",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-67 to 19-73 , inclusive, have been transferred or repealed.",
@@ -152,7 +161,11 @@
       ],
       "heading": "Secs. 19-73a to 19-73t. Commission on Hospitals and Health Care.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-73a_to_19-73t",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-73a to 19-73t , inclusive, have been transferred or repealed.",
@@ -194,7 +207,11 @@
       ],
       "heading": "Secs. 19-73u to 19-73pp. Emergency medical services.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-73u_to_19-73pp",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-73u to 19-73pp , inclusive, have been transferred or repealed.",
@@ -245,7 +262,11 @@
       ],
       "heading": "Secs. 19-74 to 19-104. Municipal health authorities.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-74_to_19-104",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-74 to 19-104 , inclusive, have been transferred or repealed.",
@@ -272,7 +293,7 @@
       ],
       "heading": "Secs. 19-105 to 19-111. District departments of health.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-105_to_19-111",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-105 to 19-111 , inclusive, have been transferred.",
@@ -319,7 +340,11 @@
       ],
       "heading": "Secs. 19-112 to 19-138. Lung disease, tuberculosis and other chronic illness.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-112_to_19-138",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-112 to 19-138 , inclusive, have been transferred or repealed.",
@@ -340,7 +365,7 @@
       ],
       "heading": "Sec. 19-138a. Kidney disease.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#sec_19-138a",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Section 19-138a has been transferred.",
@@ -367,7 +392,11 @@
       ],
       "heading": "Secs. 19-139 to 19-145. Anatomical donations.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-139_to_19-145",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-139 to 19-145 , inclusive, have been transferred or repealed.",
@@ -406,7 +435,7 @@
       ],
       "heading": "Secs. 19-146 to 19-164. Cemeteries.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-146_to_19-164",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-146 to 19-164 , inclusive, have been transferred.",
@@ -432,7 +461,7 @@
       ],
       "heading": "Secs. 19-165 to 19-169o. Crematories.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-165_to_19-169o",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-165 to 19-169o , inclusive, have been transferred.",
@@ -455,7 +484,7 @@
       ],
       "heading": "Secs. 19-169p to 19-169r. Carcinogenic substances.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-169p_to_19-169r",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-169p to 19-169r , inclusive, have been transferred.",
@@ -517,7 +546,11 @@
       ],
       "heading": "Secs. 19-170 to 19-210 l . Department of Consumer Protection. General provisions. Pure food and drugs.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-170_to_19-210l",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-170 to 19-210 l , inclusive, have been transferred or repealed.",
@@ -566,7 +599,7 @@
       ],
       "heading": "Secs. 19-211 to 19-239. Uniform Food, Drug and Cosmetic Act.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-211_to_19-239",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-211 to 19-239 , inclusive, have been transferred.",
@@ -590,7 +623,11 @@
       ],
       "heading": "Secs. 19-240 to 19-243. Retail Drug Control Act.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-240_to_19-243",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-240 to 19-243 , inclusive, have been transferred or repealed.",
@@ -669,7 +706,7 @@
       ],
       "heading": "Secs. 19-269 to 19-282. Nonalcoholic beverages.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-269_to_19-282",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-269 to 19-282 , inclusive, have been transferred.",
@@ -698,7 +735,7 @@
       ],
       "heading": "Secs. 19-283 to 19-291. Bakeries.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-283_to_19-291",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-283 to 19-291 , inclusive, have been transferred.",
@@ -719,7 +756,7 @@
       ],
       "heading": "Sec. 19-292. Illuminating oils and burning fluids.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#sec_19-292",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Section 19-292 has been transferred.",
@@ -756,7 +793,11 @@
       ],
       "heading": "Secs. 19-293 to 19-309. Pesticides.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-293_to_19-309",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-293 to 19-309 , inclusive, have been transferred or repealed.",
@@ -782,7 +823,7 @@
       ],
       "heading": "Secs. 19-310 to 19-315. Nuisances.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-310_to_19-315",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-310 to 19-315 , inclusive, have been transferred.",
@@ -811,7 +852,7 @@
       ],
       "heading": "Secs. 19-316 to 19-323j. Houses of assignation.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-316_to_19-323j",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-316 to 19-323j , inclusive, have been transferred.",
@@ -847,7 +888,7 @@
       ],
       "heading": "Secs. 19-323k to 19-323z. Solicitation of Charitable Funds Act.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-323k_to_19-323z",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-323k to 19-323z , inclusive, have been transferred.",
@@ -885,7 +926,11 @@
       ],
       "heading": "Secs. 19-324 to 19-341. Boxing and wrestling.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-324_to_19-341",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-324 to 19-341 , inclusive, have been transferred or repealed.",
@@ -915,7 +960,7 @@
       ],
       "heading": "Secs. 19-341a to 19-341j. Health clubs.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-341a_to_19-341j",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-341a to 19-341j , inclusive, have been transferred.",
@@ -970,7 +1015,11 @@
       ],
       "heading": "Secs. 19-342 to 19-375a. Tenement and lodging houses.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-342_to_19-375a",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-342 to 19-375a , inclusive, have been transferred or repealed.",
@@ -1010,7 +1059,11 @@
       ],
       "heading": "Secs. 19-376 to 19-394g. Public and other buildings.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-376_to_19-394g",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-376 to 19-394g , inclusive, have been transferred or repealed.",
@@ -1039,7 +1092,12 @@
       ],
       "heading": "Secs. 19-395 to 19-403. Department of Public Safety: State Building Code.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-395_to_19-403",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred",
+        "obsolete"
+      ],
       "content": {
         "body": [
           "Sections 19-395 to 19-403 , inclusive, have been transferred, repealed or deemed obsolete.",
@@ -1075,7 +1133,11 @@
       ],
       "heading": "Secs. 19-403a to 19-403p. State Demolition Code.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-403a_to_19-403p",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-403a to 19-403p , inclusive, have been transferred or repealed.",
@@ -1102,7 +1164,11 @@
       ],
       "heading": "Secs. 19-404 to 19-409e. Atomic energy.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-404_to_19-409e",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-404 to 19-409e , inclusive, have been transferred or repealed.",
@@ -1131,7 +1197,11 @@
       ],
       "heading": "Secs. 19-410 to 19-418. Department of Public Safety: Elevators and escalators.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-410_to_19-418",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-410 to 19-418 , inclusive, have been transferred or repealed.",
@@ -1165,7 +1235,7 @@
       ],
       "heading": "Secs. 19-418a to 19-418n. Department of Public Safety: Passenger tramways.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-418a_to_19-418n",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-418a to 19-418n , inclusive, have been transferred.",
@@ -1192,7 +1262,11 @@
       ],
       "heading": "Secs. 19-419 to 19-425. Manufacture of bedding and upholstered furniture. Secondhand hats.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-419_to_19-425",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-419 to 19-425 , inclusive, have been transferred or repealed.",
@@ -1229,7 +1303,11 @@
       ],
       "heading": "Secs. 19-426 to 19-442. Department of Public Safety: Steam boilers.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-426_to_19-442",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-426 to 19-442 , inclusive, have been transferred or repealed.",
@@ -1312,7 +1390,11 @@
       ],
       "heading": "Secs. 19-443 to 19-504j. Dependency-producing drugs.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-443_to_19-504j",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-443 to 19-504j , inclusive, have been transferred or repealed.",
@@ -1345,7 +1427,7 @@
       ],
       "heading": "Secs. 19-504k to 19-504w. Controlled substance registration.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-504k_to_19-504w",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-504k to 19-504w , inclusive, have been transferred.",
@@ -1383,7 +1465,11 @@
       ],
       "heading": "Secs. 19-505 to 19-522. Air pollution control.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-505_to_19-522",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-505 to 19-522 , inclusive, have been transferred or repealed.",
@@ -1405,7 +1491,7 @@
       ],
       "heading": "Secs. 19-523 and 19-524. Mid-Atlantic States Air Pollution Control Compact.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-523_and_19-524",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-523 and 19-524 have been transferred.",
@@ -1440,7 +1526,7 @@
       ],
       "heading": "Secs. 19-524a to 19-524o. Solid waste management.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-524a_to_19-524o",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-524a to 19-524o , inclusive, have been transferred.",
@@ -1485,7 +1571,7 @@
       ],
       "heading": "Secs. 19-524p to 19-524nn. Solid Waste Management Services Act.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-524p_to_19-524nn",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-524p to 19-524nn , inclusive, have been transferred.",
@@ -1519,7 +1605,7 @@
       ],
       "heading": "Secs. 19-525 to 19-538. Medicolegal investigations.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-525_to_19-538",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-525 to 19-538 , inclusive, have been transferred.",
@@ -1549,7 +1635,11 @@
       ],
       "heading": "Secs. 19-539 to 19-548. Youth camps.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-539_to_19-548",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-539 to 19-548 , inclusive, have been transferred or repealed.",
@@ -1578,7 +1668,7 @@
       ],
       "heading": "Secs. 19-549 to 19-557. Mass gatherings.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-549_to_19-557",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-549 to 19-557 , inclusive, have been transferred.",
@@ -1610,7 +1700,7 @@
       ],
       "heading": "Secs. 19-558 to 19-569. State Child Protection Act.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-558_to_19-569",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-558 to 19-569 , inclusive, have been transferred.",
@@ -1644,7 +1734,11 @@
       ],
       "heading": "Secs. 19-569a to 19-569n. Council on Mental Retardation. General provisions.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-569a_to_19-569n",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-569a to 19-569n , inclusive, have been transferred or repealed.",
@@ -1671,7 +1765,7 @@
       ],
       "heading": "Secs. 19-570 to 19-575g. Department of Mental Retardation.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-570_to_19-575g",
-      "status": "active",
+      "status": "transferred",
       "content": {
         "body": [
           "Sections 19-570 to 19-575g , inclusive, have been transferred.",
@@ -1743,7 +1837,11 @@
       ],
       "heading": "Secs. 19-576 to 19-626d. Health care institutions.",
       "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_333-367.htm#secs_19-576_to_19-626d",
-      "status": "active",
+      "status": "mixed",
+      "statuses": [
+        "repealed",
+        "transferred"
+      ],
       "content": {
         "body": [
           "Sections 19-576 to 19-626d , inclusive, have been transferred or repealed.",

@@ -125,6 +125,48 @@
       }
     },
     {
+      "id": "section-17a-22s",
+      "citation": "17a-22s",
+      "citations": [
+        "17a-22s"
+      ],
+      "heading": "Sec. 17a-22s. Intensive, In-Home Child and Adolescent Psychiatric Services. Reviews. Recommendations concerning models for Medicaid-funded care, other funding sources.",
+      "chapter": {
+        "id": "chapter-319",
+        "number": "319",
+        "name": "Department of Children and Families"
+      },
+      "status": "active",
+      "text": "(a) As used in this section, “Intensive In-Home Child and Adolescent Psychiatric Services”, or “IICAPS”, means in-home psychiatric treatment administered by the Yale Child Study Center at the Yale School of Medicine for families with children or adolescents who have serious emotional disturbances, and are at risk for hospitalization.\n\n(b) The Commissioner of Social Services shall consult with the Yale Child Study Center to review IICAPS and other evidence-based alternatives that focus on delivering positive outcomes for children with behavioral health issues in a sustainable manner while considering the needs and time demands on children and families enrolled in the center's IICAPS program. Not later than January 1, 2027, the commissioner shall report, in accordance with the provisions of section 11-4a, the results of the review to the Transforming Children's Behavioral Health Policy and Planning Committee established pursuant to section 2-137. The report shall include recommendations concerning IICAPS models that may be used to deliver Medicaid-funded behavioral health care in the state.\n\n(c) The Transforming Children's Behavioral Health Policy and Planning Committee established pursuant to section 2-137, within available appropriations, may contract with the Yale Child Study Center to determine what additional federal funding and reimbursements may be available for IICAPS model development and to conduct a quasi-experimental design trial of the Yale Child Study Center model to determine whether it may qualify federally as an evidence-based treatment program.",
+      "href": "?chapter=319&section=section-17a-22s",
+      "supplement": {
+        "editionYear": 2026,
+        "presentation": "new"
+      }
+    },
+    {
+      "id": "group-17a-22t-to-17a-22u-to-17a-22v-to-17a-22w-to-17a-22x-to-17a-22y-to-17a-22z",
+      "citation": null,
+      "citations": [
+        "17a-22t",
+        "17a-22u",
+        "17a-22v",
+        "17a-22w",
+        "17a-22x",
+        "17a-22y",
+        "17a-22z"
+      ],
+      "heading": "Secs. 17a-22t, 17a-22u, 17a-22v, 17a-22w, 17a-22x, 17a-22y and 17a-22z. Reserved for future use.",
+      "chapter": {
+        "id": "chapter-319",
+        "number": "319",
+        "name": "Department of Children and Families"
+      },
+      "status": "reserved",
+      "text": "Reserved for future use.",
+      "href": "?chapter=319&section=group-17a-22t-to-17a-22u-to-17a-22v-to-17a-22w-to-17a-22x-to-17a-22y-to-17a-22z"
+    },
+    {
       "id": "section-17a-22ii",
       "citation": "17a-22ii",
       "citations": [
@@ -183,48 +225,6 @@
         "editionYear": 2026,
         "presentation": "new"
       }
-    },
-    {
-      "id": "section-17a-22s",
-      "citation": "17a-22s",
-      "citations": [
-        "17a-22s"
-      ],
-      "heading": "Sec. 17a-22s. Intensive, In-Home Child and Adolescent Psychiatric Services. Reviews. Recommendations concerning models for Medicaid-funded care, other funding sources.",
-      "chapter": {
-        "id": "chapter-319",
-        "number": "319",
-        "name": "Department of Children and Families"
-      },
-      "status": "active",
-      "text": "(a) As used in this section, “Intensive In-Home Child and Adolescent Psychiatric Services”, or “IICAPS”, means in-home psychiatric treatment administered by the Yale Child Study Center at the Yale School of Medicine for families with children or adolescents who have serious emotional disturbances, and are at risk for hospitalization.\n\n(b) The Commissioner of Social Services shall consult with the Yale Child Study Center to review IICAPS and other evidence-based alternatives that focus on delivering positive outcomes for children with behavioral health issues in a sustainable manner while considering the needs and time demands on children and families enrolled in the center's IICAPS program. Not later than January 1, 2027, the commissioner shall report, in accordance with the provisions of section 11-4a, the results of the review to the Transforming Children's Behavioral Health Policy and Planning Committee established pursuant to section 2-137. The report shall include recommendations concerning IICAPS models that may be used to deliver Medicaid-funded behavioral health care in the state.\n\n(c) The Transforming Children's Behavioral Health Policy and Planning Committee established pursuant to section 2-137, within available appropriations, may contract with the Yale Child Study Center to determine what additional federal funding and reimbursements may be available for IICAPS model development and to conduct a quasi-experimental design trial of the Yale Child Study Center model to determine whether it may qualify federally as an evidence-based treatment program.",
-      "href": "?chapter=319&section=section-17a-22s",
-      "supplement": {
-        "editionYear": 2026,
-        "presentation": "new"
-      }
-    },
-    {
-      "id": "group-17a-22t-to-17a-22u-to-17a-22v-to-17a-22w-to-17a-22x-to-17a-22y-to-17a-22z",
-      "citation": null,
-      "citations": [
-        "17a-22t",
-        "17a-22u",
-        "17a-22v",
-        "17a-22w",
-        "17a-22x",
-        "17a-22y",
-        "17a-22z"
-      ],
-      "heading": "Secs. 17a-22t, 17a-22u, 17a-22v, 17a-22w, 17a-22x, 17a-22y and 17a-22z. Reserved for future use.",
-      "chapter": {
-        "id": "chapter-319",
-        "number": "319",
-        "name": "Department of Children and Families"
-      },
-      "status": "reserved",
-      "text": "Reserved for future use.",
-      "href": "?chapter=319&section=group-17a-22t-to-17a-22u-to-17a-22v-to-17a-22w-to-17a-22x-to-17a-22y-to-17a-22z"
     },
     {
       "id": "section-17a-28",

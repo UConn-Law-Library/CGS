@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-08T00:01:15.964166Z",
+  "generatedAt": "2026-12-23T18:16:30.200324Z",
   "source": {
     "name": "Index to the General Statutes of Connecticut",
     "publisher": "Connecticut General Assembly, Legislative Commissioners' Office",
@@ -30,9 +30,9 @@
   },
   "counts": {
     "headings": 5652,
-    "items": 198142,
-    "references": 171719,
-    "resolved": 169467
+    "items": 198648,
+    "references": 172907,
+    "resolved": 169507
   },
   "shards": [
     {
@@ -45,7 +45,7 @@
       "key": "a",
       "path": "a-01.json",
       "headingCount": 306,
-      "itemCount": 8891
+      "itemCount": 8903
     },
     {
       "key": "a",
@@ -57,61 +57,61 @@
       "key": "b",
       "path": "b.json",
       "headingCount": 248,
-      "itemCount": 6874
+      "itemCount": 6875
     },
     {
       "key": "c",
       "path": "c-01.json",
       "headingCount": 358,
-      "itemCount": 9017
+      "itemCount": 9020
     },
     {
       "key": "c",
       "path": "c-02.json",
-      "headingCount": 289,
-      "itemCount": 8828
+      "headingCount": 279,
+      "itemCount": 9022
     },
     {
       "key": "c",
       "path": "c-03.json",
-      "headingCount": 143,
-      "itemCount": 7537
+      "headingCount": 153,
+      "itemCount": 7647
     },
     {
       "key": "c",
       "path": "c-04.json",
       "headingCount": 37,
-      "itemCount": 4502
+      "itemCount": 4540
     },
     {
       "key": "d",
       "path": "d.json",
       "headingCount": 238,
-      "itemCount": 6164
+      "itemCount": 6171
     },
     {
       "key": "e",
       "path": "e-01.json",
       "headingCount": 63,
-      "itemCount": 8678
+      "itemCount": 8710
     },
     {
       "key": "e",
       "path": "e-02.json",
       "headingCount": 168,
-      "itemCount": 7410
+      "itemCount": 7413
     },
     {
       "key": "f",
       "path": "f.json",
       "headingCount": 297,
-      "itemCount": 7341
+      "itemCount": 7346
     },
     {
       "key": "g",
       "path": "g.json",
       "headingCount": 142,
-      "itemCount": 4514
+      "itemCount": 4528
     },
     {
       "key": "h",
@@ -123,19 +123,19 @@
       "key": "i",
       "path": "i-01.json",
       "headingCount": 134,
-      "itemCount": 8974
+      "itemCount": 8977
     },
     {
       "key": "i",
       "path": "i-02.json",
       "headingCount": 72,
-      "itemCount": 954
+      "itemCount": 958
     },
     {
       "key": "j",
       "path": "j.json",
       "headingCount": 64,
-      "itemCount": 2819
+      "itemCount": 2827
     },
     {
       "key": "k",
@@ -147,13 +147,13 @@
       "key": "l",
       "path": "l.json",
       "headingCount": 208,
-      "itemCount": 6763
+      "itemCount": 6765
     },
     {
       "key": "m",
       "path": "m-01.json",
       "headingCount": 296,
-      "itemCount": 8510
+      "itemCount": 8513
     },
     {
       "key": "m",
@@ -171,25 +171,25 @@
       "key": "n",
       "path": "n.json",
       "headingCount": 160,
-      "itemCount": 3555
+      "itemCount": 3556
     },
     {
       "key": "o",
       "path": "o.json",
       "headingCount": 107,
-      "itemCount": 987
+      "itemCount": 988
     },
     {
       "key": "p",
       "path": "p-01.json",
       "headingCount": 347,
-      "itemCount": 8786
+      "itemCount": 8797
     },
     {
       "key": "p",
       "path": "p-02.json",
       "headingCount": 102,
-      "itemCount": 8424
+      "itemCount": 8425
     },
     {
       "key": "q",
@@ -201,49 +201,49 @@
       "key": "r",
       "path": "r.json",
       "headingCount": 268,
-      "itemCount": 5823
+      "itemCount": 5831
     },
     {
       "key": "s",
       "path": "s-01.json",
       "headingCount": 317,
-      "itemCount": 8685
+      "itemCount": 8694
     },
     {
       "key": "s",
       "path": "s-02.json",
       "headingCount": 267,
-      "itemCount": 8472
+      "itemCount": 8482
     },
     {
       "key": "t",
       "path": "t-01.json",
-      "headingCount": 229,
-      "itemCount": 9226
+      "headingCount": 226,
+      "itemCount": 9224
     },
     {
       "key": "t",
       "path": "t-02.json",
-      "headingCount": 6,
-      "itemCount": 8
+      "headingCount": 9,
+      "itemCount": 13
     },
     {
       "key": "u",
       "path": "u.json",
       "headingCount": 130,
-      "itemCount": 8521
+      "itemCount": 8529
     },
     {
       "key": "v",
       "path": "v.json",
       "headingCount": 84,
-      "itemCount": 1889
+      "itemCount": 1898
     },
     {
       "key": "w",
       "path": "w.json",
       "headingCount": 161,
-      "itemCount": 5016
+      "itemCount": 5022
     },
     {
       "key": "x",

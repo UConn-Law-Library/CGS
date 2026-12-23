@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-08T00:01:15.964166Z",
+  "generatedAt": "2026-12-23T18:16:30.200324Z",
   "source": {
     "name": "Mail-In Violations and Infractions Schedule",
     "publisher": "State of Connecticut Judicial Branch",
@@ -10,16 +10,16 @@
     "pageCount": 79,
     "files": [
       {
-        "name": "e811247e8ed6fade0ec76008fc9b6d81513ca25ba704ab517b3c47bc6ae8cb20.pdf",
+        "name": "9420f1531dabfbf530b8e77e48ee4eb9536c5dae910e5e5a5ff20538900e594f.pdf",
         "url": "https://jud.ct.gov/webforms/forms/infractions.pdf",
-        "bytes": 2413389,
-        "sha256": "e811247e8ed6fade0ec76008fc9b6d81513ca25ba704ab517b3c47bc6ae8cb20"
+        "bytes": 2881571,
+        "sha256": "9420f1531dabfbf530b8e77e48ee4eb9536c5dae910e5e5a5ff20538900e594f"
       }
     ]
   },
   "counts": {
     "entries": 1793,
-    "resolved": 1779,
+    "resolved": 1771,
     "categories": 39,
     "feeRules": 10,
     "feeRuleReferences": 234,
@@ -89,12 +89,12 @@
     {
       "key": "title-14",
       "path": "title-14.json",
-      "entryCount": 838
+      "entryCount": 831
     },
     {
       "key": "title-15",
       "path": "title-15.json",
-      "entryCount": 98
+      "entryCount": 97
     },
     {
       "key": "title-16",
@@ -274,7 +274,7 @@
     {
       "key": "unresolved",
       "path": "unresolved.json",
-      "entryCount": 14
+      "entryCount": 22
     }
   ]
 }
